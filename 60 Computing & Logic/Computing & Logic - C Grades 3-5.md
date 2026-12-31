@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** a named, repeatable set of steps is an algorithm, loops let you repeat steps without rewriting them, and a computer (or a busy parent) can seem to do many things "at once" by switching between them quickly.
 
-**Spiral note:** builds on [[Computing & Logic - B Grades 1-2]] — if/then rules and turn-taking are already familiar; this band names "algorithm" and "loop" directly and introduces multitasking as the fast-turn-taking idea, in step with [[Information & Communication - C Grades 3-5]]'s context-switching lesson.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - B Grades 1-2]] — if/then rules and turn-taking are already familiar; this band names "algorithm" and "loop" directly and introduces multitasking as the fast-turn-taking idea, in step with [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - C Grades 3-5]]'s context-switching lesson.
 
 ## Hands-on activities
 - Write out a real algorithm (steps to tie a shoe, steps to make toast) and have someone else follow it exactly, debugging where it's ambiguous.
@@ -26,13 +25,13 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Debug** — finding and fixing the specific step that made an instruction set fail.
 - **Multitask** — switching between two or more activities fast enough that they appear to happen at the same time.
 
-Held back for later: *time-division multiplexing* and *frequency-division multiplexing* — the formal engineering names for sharing one resource among many users — both arrive by name in [[Computing & Logic - D Grades 6-8]]. This band names the repeatable procedure and the fast-switching illusion; the formal sharing strategies come once she's seen both well enough to want a precise name.
+Held back for later: *time-division multiplexing* and *frequency-division multiplexing* — the formal engineering names for sharing one resource among many users — both arrive by name in [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - D Grades 6-8]]. This band names the repeatable procedure and the fast-switching illusion; the formal sharing strategies come once she's seen both well enough to want a precise name.
 
 ## Draft
 
 ### Writing a Real Algorithm
 
-Have the child write out the exact steps to do something they know well — tying a shoe, making toast — then hand the steps to someone else to follow with no help and no assumptions filled in. Watch where it breaks: a missing step, an ambiguous instruction, an order that doesn't actually work. Debug it together and try again. This is the Band B "scrambled instructions" lesson's grown-up sibling — now the child is building and fixing a real algorithm, not just reordering one. A recipe is a familiar real-world algorithm too — see [[Information & Communication - C Grades 3-5]]'s Markdown recipe lesson, where numbering the steps is the same sequencing idea written down as markup instead of just followed.
+Have the child write out the exact steps to do something they know well — tying a shoe, making toast — then hand the steps to someone else to follow with no help and no assumptions filled in. Watch where it breaks: a missing step, an ambiguous instruction, an order that doesn't actually work. Debug it together and try again. This is the Band B "scrambled instructions" lesson's grown-up sibling — now the child is building and fixing a real algorithm, not just reordering one. A recipe is a familiar real-world algorithm too — see [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - C Grades 3-5]]'s Markdown recipe lesson, where numbering the steps is the same sequencing idea written down as markup instead of just followed.
 
 ### Ten Jumping Jacks, One Instruction
 
@@ -40,5 +39,5 @@ Compare writing "jump" ten separate times versus writing "do 10 jumping jacks" o
 
 ### Is That Really Multitasking?
 
-Watch someone genuinely multitasking — stirring a pot while talking on the phone, say — and ask: "is that really two things at once, or is it switching back and forth really fast?" Watch closely together for the tells: a pause in stirring during a tricky sentence, a beat of silence on the phone during a tricky stir. This is the same question [[Information & Communication - C Grades 3-5]] is asking from the message side — both strands are circling the same discovery, that "at once" is often really "fast switching" underneath.
+Watch someone genuinely multitasking — stirring a pot while talking on the phone, say — and ask: "is that really two things at once, or is it switching back and forth really fast?" Watch closely together for the tells: a pause in stirring during a tricky sentence, a beat of silence on the phone during a tricky stir. This is the same question [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - C Grades 3-5]] is asking from the message side — both strands are circling the same discovery, that "at once" is often really "fast switching" underneath.
 

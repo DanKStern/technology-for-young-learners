@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** groups can have groups inside them (a folder inside a folder), and a family has a shape too (parents, grandparents, siblings).
 
-**Spiral note:** builds on [[Systems, Hierarchy & Nesting - A PreK-K]] — nesting toys become nested real-world categories; this band adds the idea that a category can itself contain smaller categories, not just objects.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - A PreK-K]] — nesting toys become nested real-world categories; this band adds the idea that a category can itself contain smaller categories, not just objects.
 
 ## Hands-on activities
 - Organize a real toy bin into labeled sub-bins (animals → dogs, cats; vehicles → cars, trucks).
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Generation** — one layer of a family, such as parents or grandparents, all at the same distance from the child.
 - **Narrow down** — removing some of the remaining possibilities with each new piece of information.
 
-Held back for later: *path* (the written list of nested steps needed to reach one specific thing) and *classification* (a formal, agreed-on nesting system) — both arrive by name in [[Systems, Hierarchy & Nesting - C Grades 3-5]].
+Held back for later: *path* (the written list of nested steps needed to reach one specific thing) and *classification* (a formal, agreed-on nesting system) — both arrive by name in [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - C Grades 3-5]].
 
 ## Draft
 
@@ -40,5 +39,5 @@ Draw a simple family tree together, Becca at the bottom, her parents above her, 
 
 ### Twenty Questions
 
-Pick a secret animal (or object) and let her ask yes/no questions that narrow it down step by step — "does it have fur?" → "is it a pet?" → "is it a dog?" Each question should split the remaining possibilities into a smaller group than the question before it. Afterward, ask her to describe what she was doing in her own words: "How did asking about fur help you guess faster than just naming animals?" This same shape — a big category splitting into smaller ones until you land on one thing — becomes real classification (file paths, biological categories) at [[Systems, Hierarchy & Nesting - C Grades 3-5]], and class hierarchies in code at [[Systems, Hierarchy & Nesting - D Grades 6-8]].
+Pick a secret animal (or object) and let her ask yes/no questions that narrow it down step by step — "does it have fur?" → "is it a pet?" → "is it a dog?" Each question should split the remaining possibilities into a smaller group than the question before it. Afterward, ask her to describe what she was doing in her own words: "How did asking about fur help you guess faster than just naming animals?" This same shape — a big category splitting into smaller ones until you land on one thing — becomes real classification (file paths, biological categories) at [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - C Grades 3-5]], and class hierarchies in code at [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - D Grades 6-8]].
 

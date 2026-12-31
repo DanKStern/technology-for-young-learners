@@ -1,15 +1,14 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
 
 # Forces & Motion
 
-Spiral strand — see [[Curriculum Outline - Technology for Young Learners]] for the overall structure and [[Scope and Sequence]] for the full grid.
+Spiral strand — see [[Projects/Technology for Young Learners/00 General/Curriculum Outline - Technology for Young Learners]] for the overall structure and [[Projects/Technology for Young Learners/00 General/Scope and Sequence]] for the full grid.
 
-- [[Forces & Motion - A PreK-K]]
-- [[Forces & Motion - B Grades 1-2]]
-- [[Forces & Motion - C Grades 3-5]]
-- [[Forces & Motion - D Grades 6-8]]
+- [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - A PreK-K]]
+- [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - B Grades 1-2]]
+- [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - C Grades 3-5]]
+- [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - D Grades 6-8]]

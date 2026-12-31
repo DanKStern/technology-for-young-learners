@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** a computer file has an address made of folders inside folders (a path), and living things are sorted into a formal hierarchy too (kingdom down to species, simplified).
 
-**Spiral note:** builds on [[Systems, Hierarchy & Nesting - B Grades 1-2]] — folders-in-folders was physical and informal; this band makes it formal with a real file-explorer path, and pairs it with the biological classification hierarchy as a second real-world example of the same nesting pattern, echoing [[Life & Living Systems - C Grades 3-5]]'s cells idea.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - B Grades 1-2]] — folders-in-folders was physical and informal; this band makes it formal with a real file-explorer path, and pairs it with the biological classification hierarchy as a second real-world example of the same nesting pattern, echoing [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]]'s cells idea.
 
 ## Hands-on activities
 - Open a real file explorer and navigate `Documents → Pictures → Vacation → photo.jpg`, writing out the full path.
@@ -25,7 +24,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Classification** — a formal system that sorts living things into nested groups, agreed on and used the same way by everyone.
 - **Level** — one step in a nested path or classification, narrower than the one above it and wider than the one below.
 
-Held back for later: *hierarchy* — the general name for this nested-narrowing pattern, used the same way whether it's describing files, animals, or code — arrives by name in [[Systems, Hierarchy & Nesting - D Grades 6-8]].
+Held back for later: *hierarchy* — the general name for this nested-narrowing pattern, used the same way whether it's describing files, animals, or code — arrives by name in [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - D Grades 6-8]].
 
 ## Draft
 

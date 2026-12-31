@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Sort** — putting each thing into the group it matches.
 - **Bigger / smaller** — holding more or less space than something else.
 
-Held back for later: *nesting* (the pattern of inside-inside-inside, repeating) and *category* (a named kind of group) — both arrive by name in [[Systems, Hierarchy & Nesting - B Grades 1-2]]. This band names only what she can touch and see directly; the pattern gets its word once she's noticed it enough times to want one.
+Held back for later: *nesting* (the pattern of inside-inside-inside, repeating) and *category* (a named kind of group) — both arrive by name in [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - B Grades 1-2]]. This band names only what she can touch and see directly; the pattern gets its word once she's noticed it enough times to want one.
 
 ## Draft
 
@@ -40,5 +39,5 @@ Give her a mixed pile of toys and two or three empty bins, and ask her to put th
 
 ### Boxes Inside Boxes
 
-Walk around the house and find a real something-inside-something-inside-something — a toy box inside her closet inside her bedroom is the easiest one. Trace it out loud together, pointing at each layer: "the toy is inside the box, the box is inside the closet, the closet is inside your room." Ask if she can find another one on her own. This noticing — that "inside of inside of inside" shows up everywhere, not just in her toy bin — is exactly what gets a name (nesting, categories) once she's at [[Systems, Hierarchy & Nesting - B Grades 1-2]].
+Walk around the house and find a real something-inside-something-inside-something — a toy box inside her closet inside her bedroom is the easiest one. Trace it out loud together, pointing at each layer: "the toy is inside the box, the box is inside the closet, the closet is inside your room." Ask if she can find another one on her own. This noticing — that "inside of inside of inside" shows up everywhere, not just in her toy bin — is exactly what gets a name (nesting, categories) once she's at [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - B Grades 1-2]].
 

@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** living things are built from tiny building blocks called cells, and living things depend on each other in food chains and ecosystems.
 
-**Spiral note:** builds on [[Life & Living Systems - B Grades 1-2]] — life cycles and body parts are already familiar; this band adds the cell as the "tiny building block," explicitly paired with [[Matter & Energy - C Grades 3-5]]'s atoms/molecules as the same kind of idea one level up.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - B Grades 1-2]] — life cycles and body parts are already familiar; this band adds the cell as the "tiny building block," explicitly paired with [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - C Grades 3-5]]'s atoms/molecules as the same kind of idea one level up.
 
 ## Hands-on activities
 - Look at onion skin or a cheek-swab cell under a cheap microscope or magnifier; sketch what's seen.
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Ecosystem** — a set of living things in one place, depending on each other to survive.
 - **Body system** — a group of parts working together inside a body toward one job, like breaking down food.
 
-Held back for later: *food web* (the fuller picture of dependencies a food chain is a simplified slice of) — arrives in [[Life & Living Systems - D Grades 6-8]]. This band draws a single line of who-eats-whom; the tangle of lines connecting to each other waits until she's seen enough single lines to want the bigger picture.
+Held back for later: *food web* (the fuller picture of dependencies a food chain is a simplified slice of) — arrives in [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - D Grades 6-8]]. This band draws a single line of who-eats-whom; the tangle of lines connecting to each other waits until she's seen enough single lines to want the bigger picture.
 
 ## Draft
 
@@ -36,7 +35,7 @@ Using a cheap magnifier or basic microscope, look at a thin slice of onion skin 
 
 ### Grass, Rabbit, Fox
 
-Build a simple food chain with drawings or pictures from a real local ecosystem — grass, a rabbit that eats the grass, a fox that eats the rabbit. Ask at each link: "what happens to this one if the one before it disappears?" (No grass, no rabbits; no rabbits, hungry foxes.) This sets up — without naming it yet — the idea that a chain is really a web of dependencies, which [[Life & Living Systems - D Grades 6-8]] widens into something closer to the real picture.
+Build a simple food chain with drawings or pictures from a real local ecosystem — grass, a rabbit that eats the grass, a fox that eats the rabbit. Ask at each link: "what happens to this one if the one before it disappears?" (No grass, no rabbits; no rabbits, hungry foxes.) This sets up — without naming it yet — the idea that a chain is really a web of dependencies, which [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - D Grades 6-8]] widens into something closer to the real picture.
 
 ### A Machine Made of Parts
 

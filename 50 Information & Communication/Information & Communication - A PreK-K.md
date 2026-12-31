@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -25,7 +24,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Listen** — taking in what someone else is saying without talking at the same time.
 - **Guess** — picking an answer before being told whether it's right.
 
-Held back for later: *signal* (something that carries a message without words) and *message* (the information being sent) — both arrive by name in [[Information & Communication - B Grades 1-2]]. This band only notices that information can move between people without talking; the words for it come once she's collected enough examples to want one.
+Held back for later: *signal* (something that carries a message without words) and *message* (the information being sent) — both arrive by name in [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - B Grades 1-2]]. This band only notices that information can move between people without talking; the words for it come once she's collected enough examples to want one.
 
 ## Draft
 
@@ -39,5 +38,5 @@ Use a toy traffic light, a drawing of one, or just a held-up red vs. green card,
 
 ### Charades
 
-Act out something simple without words — brushing teeth, a dog barking, eating ice cream — and let her guess, then switch roles. Afterward ask: "How did you understand me even though I didn't say anything?" Follow with the pet-or-sibling question if you have one on hand: "How does [pet/baby] tell you things without talking?" Collecting a few of these — the light, the charade, the pet — is the groundwork for naming "signals" and "messages" explicitly at [[Information & Communication - B Grades 1-2]].
+Act out something simple without words — brushing teeth, a dog barking, eating ice cream — and let her guess, then switch roles. Afterward ask: "How did you understand me even though I didn't say anything?" Follow with the pet-or-sibling question if you have one on hand: "How does [pet/baby] tell you things without talking?" Collecting a few of these — the light, the charade, the pet — is the groundwork for naming "signals" and "messages" explicitly at [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - B Grades 1-2]].
 

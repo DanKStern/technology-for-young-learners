@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** forces can be measured — bigger push, faster motion — and simple machines let you trade force for distance.
 
-**Spiral note:** builds on [[Forces & Motion - B Grades 1-2]] — gravity and friction already have names; now they get numbers (time, distance) and a first qualitative analogy out to another domain.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - B Grades 1-2]] — gravity and friction already have names; now they get numbers (time, distance) and a first qualitative analogy out to another domain.
 
 ## Hands-on activities
 - Time a ball's fall from several heights with a stopwatch; graph height vs. fall time.
@@ -25,7 +24,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Lever** — a bar that pivots on a fixed point, trading force on one side for distance on the other.
 - **Resistance** — something that opposes a flow, introduced here only by analogy to friction; the same word later describes what slows an electric current.
 
-Held back for later: the formal ideas that friction is energy converted to heat, and that motion carries momentum that has to go somewhere in a collision, arrive in [[Forces & Motion - D Grades 6-8]].
+Held back for later: the formal ideas that friction is energy converted to heat, and that motion carries momentum that has to go somewhere in a collision, arrive in [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - D Grades 6-8]].
 
 ## Draft
 
@@ -41,5 +40,5 @@ Coast the same toy car down the same ramp onto three different surfaces — tile
 
 Build a simple ramp out of a board and a lever out of a ruler balanced on a pencil, and use each to lift a weight that's hard to lift by hand alone. Does the ramp feel easier the longer and shallower it is? Does the lever feel easier the farther the weight sits from the pencil? The idea to land on, in the child's own words if possible: these tools don't make the work disappear — they trade less force for more distance to move the same weight.
 
-Close by naming the cross-domain echo explicitly: slowing motion by rubbing (friction) has the same shape as something slowing the flow of electricity (resistance) — different stuff moving, same idea of something resisting a flow. Don't force the physics of *why* yet; that's a flag planted for [[Forces & Motion - D Grades 6-8]] to pick up.
+Close by naming the cross-domain echo explicitly: slowing motion by rubbing (friction) has the same shape as something slowing the flow of electricity (resistance) — different stuff moving, same idea of something resisting a flow. Don't force the physics of *why* yet; that's a flag planted for [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - D Grades 6-8]] to pick up.
 

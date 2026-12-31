@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** living things go through a life cycle (egg → caterpillar → butterfly, seed → sprout → plant), and we sense the world through five named senses.
 
-**Spiral note:** builds on [[Life & Living Systems - A PreK-K]] — the child has already watched a plant or pet grow; this band gives the growth stages names and orders them into a cycle.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - A PreK-K]] — the child has already watched a plant or pet grow; this band gives the growth stages names and orders them into a cycle.
 
 ## Hands-on activities
 - Raise a butterfly from caterpillar (or watch a time-lapse) and draw each stage in order. Materials: backup butterfly time-lapse video queued offline; index cards + crayons.
@@ -27,7 +26,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Leaf** — the flat, spread-out part that catches sunlight.
 - **Senses** — the five ways a body takes in information about the world: sight, hearing, smell, taste, touch.
 
-Held back for later: *cells* (the much smaller "parts with jobs" that roots, stems, and leaves are themselves built from) — arrives in [[Life & Living Systems - C Grades 3-5]]. This band names the parts she can see; the parts too small to see wait until she's ready to go smaller.
+Held back for later: *cells* (the much smaller "parts with jobs" that roots, stems, and leaves are themselves built from) — arrives in [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]]. This band names the parts she can see; the parts too small to see wait until she's ready to go smaller.
 
 ## Draft
 
@@ -37,7 +36,7 @@ This one isn't a single sit-down activity — it's a check-in you repeat over da
 
 Once there are several cards, lay them out in order and ask her to name each stage: seed, sprout, leaves, flower (or egg, caterpillar, chrysalis, butterfly). Then ask the question that turns a line into a cycle: "What happens after the flower? After the butterfly?" A flower makes seeds. A butterfly lays eggs. The line of cards loops back around to the first card — that's the actual shape of a life cycle, not a straight path from small to big.
 
-While you're looking at the plant, it's a natural moment to compare it to an animal she knows well — a pet, or herself. Roots drink water the way a mouth does; leaves "eat" sunlight the way a mouth eats food. Different-looking parts, same job. Save the deeper version of "what are living things actually built from" for later — this band is just about noticing that living things have parts with jobs, and that those jobs repeat in a cycle (see [[Life & Living Systems - C Grades 3-5]] for where "parts" gets a much smaller, much more interesting answer).
+While you're looking at the plant, it's a natural moment to compare it to an animal she knows well — a pet, or herself. Roots drink water the way a mouth does; leaves "eat" sunlight the way a mouth eats food. Different-looking parts, same job. Save the deeper version of "what are living things actually built from" for later — this band is just about noticing that living things have parts with jobs, and that those jobs repeat in a cycle (see [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]] for where "parts" gets a much smaller, much more interesting answer).
 
 ### The Five Senses Game
 
@@ -53,4 +52,4 @@ Then take each part in turn, question before answer. Roots: "The plant can't wal
 
 Now flip it onto her: "You don't have roots or leaves — so how do you get water, and how do you get your energy?" Her mouth drinks the way roots do; eating is how she gets energy the way a leaf gets its energy from sunlight. Different-looking parts, same two jobs. Close by asking her to put one shared job into her own words.
 
-If "Watching Something Grow" already ran this visit, call back to it explicitly: point at the sprouted seed and ask "which part came up first?" (usually the root) and "why would the root need to grow before anything else?" — that ties this lesson to the growth check-in instead of leaving the two side by side as unrelated activities. This is also the direct ancestor of the much smaller "parts with jobs" answer waiting in [[Life & Living Systems - C Grades 3-5]] — cells — though that word has no business coming up yet.
+If "Watching Something Grow" already ran this visit, call back to it explicitly: point at the sprouted seed and ask "which part came up first?" (usually the root) and "why would the root need to grow before anything else?" — that ties this lesson to the growth check-in instead of leaving the two side by side as unrelated activities. This is also the direct ancestor of the much smaller "parts with jobs" answer waiting in [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]] — cells — though that word has no business coming up yet.

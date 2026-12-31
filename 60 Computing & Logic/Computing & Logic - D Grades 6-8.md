@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,11 +8,11 @@ tags: [youth-curriculum]
 
 **Core idea:** a single wire can carry many separate conversations at once by splitting either by time (time-division multiplexing) or by frequency (frequency-division multiplexing) — the formal engineering version of "taking turns" from Band B and "doing many things at once" from Band C.
 
-**Spiral note:** builds on [[Computing & Logic - C Grades 3-5]] — algorithms, loops, and multitasking-as-fast-switching are already familiar; this band names the two concrete multiplexing strategies and connects explicitly back to [[Information & Communication - D Grades 6-8]]'s bandwidth/sharing-a-channel lesson — this is the original seed concept this whole curriculum grew from.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - C Grades 3-5]] — algorithms, loops, and multitasking-as-fast-switching are already familiar; this band names the two concrete multiplexing strategies and connects explicitly back to [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - D Grades 6-8]]'s bandwidth/sharing-a-channel lesson — this is the original seed concept this whole curriculum grew from.
 
 ## Hands-on activities
 - Time-division demo: several children "share" one marker, each getting a fixed number of seconds to draw before passing it on — that's time-division multiplexing.
-- Frequency-division demo: play two different-pitched tones (or walkie-talkie channels) at once and show both can be received separately by filtering for pitch — that's frequency-division multiplexing. [[Voice Scope]] can do the filtering.
+- Frequency-division demo: play two different-pitched tones (or walkie-talkie channels) at once and show both can be received separately by filtering for pitch — that's frequency-division multiplexing. [[Projects/Technology for Young Learners/00 General/Voice Scope]] can do the filtering.
 - Revisit Band B's "two kids share one toy by taking turns" and Band C's multitasking parent, and explicitly name both as early, informal versions of this band's two formal strategies.
 - Research (or watch a short video on) how old telephone systems carried many calls on one wire — the real-world case this whole strand traces back to.
 
@@ -23,6 +22,11 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 
 - **Time-division multiplexing** — sharing one resource among many users by giving each a fixed time slot, in turn.
 - **Frequency-division multiplexing** — sharing one resource among many users at the same time, separated by frequency instead of by turn.
+
+## Source Clippings
+
+- History of PLATO at University of Illinois — real-world time-sharing case study: PLATO's mainframes served up to ~1,000 simultaneous terminals off a single machine, a direct example of time-division multiplexing at institutional scale. (not yet clipped into the vault)
+- [[Zettelkasten/Algorithms to Live By - Review Synopsis]] — general CS/decision-theory book review (optimal stopping, explore/exploit, caching, scheduling); mechanism-level algorithmic thinking relevant at this band.
 
 ## Draft
 
@@ -34,7 +38,7 @@ Give several kids one marker and a strict timer — five seconds each, in a fixe
 
 Play two different-pitched tones at the same time (two phones, two instruments, or two walkie-talkies on different channels) and ask whether the child can tell both are happening, and whether they can pick out just one if they try. Explain that a radio or a filter can do exactly that on purpose — separate signals by pitch (frequency) rather than by turn — and name this frequency-division multiplexing: many signals sharing the same space at the same time, separated by frequency instead of by turns.
 
-To actually do the separating, use [[Voice Scope]] as the filter. Play a low tone (around 200 Hz) from one phone and a high tone (around 2000 Hz) from another — any free tone-generator app or web page works — and record both at once. On playback, switch on only Bear: just the low tone comes through. Switch on only Bird: just the high one. Two "calls" in the same air, recorded together, pulled apart cleanly by frequency — the same trick the phone company used on a wire, and the same animal buttons from [[Matter & Energy - B Grades 1-2#Which Animal Lives in Your Voice?|Band B]], now doing an engineering job.
+To actually do the separating, use [[Projects/Technology for Young Learners/00 General/Voice Scope]] as the filter. Play a low tone (around 200 Hz) from one phone and a high tone (around 2000 Hz) from another — any free tone-generator app or web page works — and record both at once. On playback, switch on only Bear: just the low tone comes through. Switch on only Bird: just the high one. Two "calls" in the same air, recorded together, pulled apart cleanly by frequency — the same trick the phone company used on a wire, and the same animal buttons from [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - B Grades 1-2#Which Animal Lives in Your Voice?|Band B]], now doing an engineering job.
 
 ### The Original Problem
 

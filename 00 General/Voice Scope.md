@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-31"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 A kid-friendly oscilloscope for the voice: a single web page that shows a child's voice from the computer's microphone as a picture, records four seconds of it, and plays the recording back split into four frequency bands she can switch on and off. Unlike the other props in this curriculum it's software, but it plays the same role — the real object in front of the child that the lesson is built around.
 
-Built 2026-10-30 for Becca's visit. The lessons below were drafted 2026-10-31 assuming that first session went well. First real session was 2026-11-01: starting cold from a voice-shaped line graph read too abstract for Band A, so the Band A lesson and the lesson list below were revised to lead with a simpler loudness display and a prediction game instead — see the revision note on [[Matter & Energy - A PreK-K#Seeing Your Voice|Seeing Your Voice]]. The new Band A and Band B activities below (Guess the Sound, Piano Pictures, Step by Step, Then Smooth) assume Voice Scope features that don't exist yet — a light-bar loudness display, a canned sound library, a piano/tone input with a frequency readout, and an adjustable tone generator — noted inline where each one applies. No rebuild planned yet; these are drafted ahead of the tool, same as the rest of this file was.
+Built 2026-10-30 for Becca's visit. The lessons below were drafted 2026-10-31 assuming that first session went well. First real session was 2026-11-01: starting cold from a voice-shaped line graph read too abstract for Band A, so the Band A lesson and the lesson list below were revised to lead with a simpler loudness display and a prediction game instead — see the revision note on [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - A PreK-K#Seeing Your Voice|Seeing Your Voice]]. The new Band A and Band B activities below (Guess the Sound, Piano Pictures, Step by Step, Then Smooth) assume Voice Scope features that don't exist yet — a light-bar loudness display, a canned sound library, a piano/tone input with a frequency readout, and an adjustable tone generator — noted inline where each one applies. No rebuild planned yet; these are drafted ahead of the tool, same as the rest of this file was.
 
 ## What's on the screen
 
@@ -40,12 +39,12 @@ Built 2026-10-30 for Becca's visit. The lessons below were drafted 2026-10-31 as
 
 ## Lessons that use it
 
-- [[Matter & Energy - A PreK-K#Seeing Your Voice|Seeing Your Voice]] — Band A
-- [[Matter & Energy - A PreK-K#Guess the Sound|Guess the Sound]] — Band A
-- [[Matter & Energy - B Grades 1-2#Fast Wiggles, Slow Wiggles|Fast Wiggles, Slow Wiggles]] — Band B
-- [[Matter & Energy - B Grades 1-2#Which Animal Lives in Your Voice?|Which Animal Lives in Your Voice?]] — Band B
-- [[Matter & Energy - B Grades 1-2#Piano Pictures|Piano Pictures]] — Band B
-- [[Matter & Energy - B Grades 1-2#Step by Step, Then Smooth|Step by Step, Then Smooth]] — Band B
-- [[Information & Communication - C Grades 3-5#Which Part Carries the Words?|Which Part Carries the Words?]] — Band C
-- [[Information & Communication - D Grades 6-8#How Much Voice Does a Telephone Need?|How Much Voice Does a Telephone Need?]] — Band D
-- [[Computing & Logic - D Grades 6-8#Two Tones, One Air|Two Tones, One Air]] — Band D (Voice Scope as the filter)
+- [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - A PreK-K#Seeing Your Voice|Seeing Your Voice]] — Band A
+- [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - A PreK-K#Guess the Sound|Guess the Sound]] — Band A
+- [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - B Grades 1-2#Fast Wiggles, Slow Wiggles|Fast Wiggles, Slow Wiggles]] — Band B
+- [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - B Grades 1-2#Which Animal Lives in Your Voice?|Which Animal Lives in Your Voice?]] — Band B
+- [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - B Grades 1-2#Piano Pictures|Piano Pictures]] — Band B
+- [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - B Grades 1-2#Step by Step, Then Smooth|Step by Step, Then Smooth]] — Band B
+- [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - C Grades 3-5#Which Part Carries the Words?|Which Part Carries the Words?]] — Band C
+- [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - D Grades 6-8#How Much Voice Does a Telephone Need?|How Much Voice Does a Telephone Need?]] — Band D
+- [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - D Grades 6-8#Two Tones, One Air|Two Tones, One Air]] — Band D (Voice Scope as the filter)

@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Slow** — covering less distance in the same amount of time.
 - **Stop** — no longer changing position.
 
-Held back for later: *gravity* (the pull that brings things down) and *friction* (the rubbing that slows things down) — both arrive by name in [[Forces & Motion - B Grades 1-2]]. This band names only what she can watch directly; the causes get their words once she's seen enough instances to want one.
+Held back for later: *gravity* (the pull that brings things down) and *friction* (the rubbing that slows things down) — both arrive by name in [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - B Grades 1-2]]. This band names only what she can watch directly; the causes get their words once she's seen enough instances to want one.
 
 ## Draft
 
@@ -42,5 +41,5 @@ Prop a board on a book to make a simple ramp, and cover half of it in cloth or a
 
 Switch to the toy car next: push it across carpet, then a smooth floor, then sandpaper if you have it, asking each time "how far do you think it'll go?" before pushing with about the same strength.
 
-Close by naming what's happening in only the words this band allows: "Some ground holds on to things more, some ground lets them go further." No "friction" yet — that word, and the word for the falling thing too, are waiting for her at [[Forces & Motion - B Grades 1-2]].
+Close by naming what's happening in only the words this band allows: "Some ground holds on to things more, some ground lets them go further." No "friction" yet — that word, and the word for the falling thing too, are waiting for her at [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - B Grades 1-2]].
 

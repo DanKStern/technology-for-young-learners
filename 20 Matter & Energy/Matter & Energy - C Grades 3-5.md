@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** everything is made of tiny building blocks (atoms/molecules) too small to see, and there's a real difference between a physical change (ice to water) and a chemical change (baking soda + vinegar).
 
-**Spiral note:** builds on [[Matter & Energy - B Grades 1-2]] — states of matter and reversibility are already familiar; this band explains *why* some changes are reversible (same molecules, rearranged) and some aren't (new molecules made). Sets up the explicit cross-strand parallel to [[Life & Living Systems - C Grades 3-5]], where cells play the same "tiny building block" role for living things.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - B Grades 1-2]] — states of matter and reversibility are already familiar; this band explains *why* some changes are reversible (same molecules, rearranged) and some aren't (new molecules made). Sets up the explicit cross-strand parallel to [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]], where cells play the same "tiny building block" role for living things.
 
 ## Hands-on activities
 - Mix baking soda and vinegar; watch the fizzing and feel the temperature change — evidence a chemical change happened.
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Physical change** — the same molecules, rearranged into a different form.
 - **Chemical change** — the atoms recombined into molecules that didn't exist before.
 
-Held back for later: *energy transfer* as its own named idea — the mitten activity above touches it without naming it yet, and it gets full treatment in [[Matter & Energy - D Grades 6-8]]. This band draws the line between rearranging and recombining; the word for heat moving from one thing to another waits until it can be traced start to finish.
+Held back for later: *energy transfer* as its own named idea — the mitten activity above touches it without naming it yet, and it gets full treatment in [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - D Grades 6-8]]. This band draws the line between rearranging and recombining; the word for heat moving from one thing to another waits until it can be traced start to finish.
 
 ## Draft
 
@@ -40,5 +39,5 @@ Using two small balls and one larger ball, build a simple model of a water molec
 
 ### Why a Mitten Keeps You Warm
 
-Hand the child a mitten and ask: "does the mitten make heat, or does it do something else?" Most will say it makes you warm — push back gently by asking what happens if an already-cold hand goes into a mitten in the freezer. A mitten doesn't create heat; it slows heat from leaving your hand, by trapping air that doesn't conduct heat well. This is a first, concrete touch of energy transfer — heat moves from warm things to cold things unless something slows it down — that gets its full treatment once [[Matter & Energy - D Grades 6-8]] traces an entire energy story end to end.
+Hand the child a mitten and ask: "does the mitten make heat, or does it do something else?" Most will say it makes you warm — push back gently by asking what happens if an already-cold hand goes into a mitten in the freezer. A mitten doesn't create heat; it slows heat from leaving your hand, by trapping air that doesn't conduct heat well. This is a first, concrete touch of energy transfer — heat moves from warm things to cold things unless something slows it down — that gets its full treatment once [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - D Grades 6-8]] traces an entire energy story end to end.
 

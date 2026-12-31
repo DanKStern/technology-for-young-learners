@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **At the same time** — two things happening together, neither one before the other.
 - **Directions** — spoken words that describe exactly what to do.
 
-Held back for later: *if/then rule* and *sharing by taking turns* — both arrive by name in [[Computing & Logic - B Grades 1-2]]. This band names only the raw experience of order and simultaneity; the formal rules for handling them come once she's felt enough of each to want a name for it.
+Held back for later: *if/then rule* and *sharing by taking turns* — both arrive by name in [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - B Grades 1-2]]. This band names only the raw experience of order and simultaneity; the formal rules for handling them come once she's felt enough of each to want a name for it.
 
 ## Draft
 
@@ -40,5 +39,5 @@ Try patting your head and rubbing your belly at the same time together, and let 
 
 ### Robot Game
 
-Be the "robot": tell her you'll do exactly what she says, no more and no less, and have her give you spoken directions to walk across the room or reach something. Follow her instructions totally literally, including any gaps she leaves ("walk forward" straight into a wall if she doesn't say to stop or turn). The resulting silliness is the lesson, and it's the direct ancestor of the same exercise waiting in [[Computing & Logic - B Grades 1-2]], where the gaps in a set of written instructions get taken seriously as a real problem to solve.
+Be the "robot": tell her you'll do exactly what she says, no more and no less, and have her give you spoken directions to walk across the room or reach something. Follow her instructions totally literally, including any gaps she leaves ("walk forward" straight into a wall if she doesn't say to stop or turn). The resulting silliness is the lesson, and it's the direct ancestor of the same exercise waiting in [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - B Grades 1-2]], where the gaps in a set of written instructions get taken seriously as a real problem to solve.
 

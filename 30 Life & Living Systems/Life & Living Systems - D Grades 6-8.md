@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** traits are passed down through instructions (DNA) inside cells, living things change over generations to fit their environment (adaptation/evolution), and an ecosystem is a web of feedback loops, not just a one-way food chain.
 
-**Spiral note:** builds on [[Life & Living Systems - C Grades 3-5]] — cells and food chains are already familiar; this band adds DNA as the cell's "instruction set," an explicit echo of [[Computing & Logic - D Grades 6-8]]'s step-by-step instructions idea, and reframes the food chain as a looping system, echoing [[Systems, Hierarchy & Nesting - D Grades 6-8]].
+**Spiral note:** builds on [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]] — cells and food chains are already familiar; this band adds DNA as the cell's "instruction set," an explicit echo of [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - D Grades 6-8]]'s step-by-step instructions idea, and reframes the food chain as a looping system, echoing [[Projects/Technology for Young Learners/40 Systems, Hierarchy & Nesting/Systems, Hierarchy & Nesting - D Grades 6-8]].
 
 ## Hands-on activities
 - Trace a visible inherited trait (eye color, attached vs. unattached earlobes) through a family tree.
@@ -40,9 +39,9 @@ Pick one concrete adaptation — polar bear fur, cactus spines, a cheetah's buil
 
 ### Pulling One Thread Out of the Web
 
-Build a food web, not just a chain, with real species from one ecosystem connected by string — several producers, several consumers, overlapping connections rather than one straight line. Physically remove one node (cut its strings, lift it out) and ask the child to trace what else goes slack or gets overloaded. The food *chain* from [[Life & Living Systems - C Grades 3-5]] was a simplification; this is closer to what's actually there — a web where removing one thing ripples outward in ways that aren't always obvious in advance.
+Build a food web, not just a chain, with real species from one ecosystem connected by string — several producers, several consumers, overlapping connections rather than one straight line. Physically remove one node (cut its strings, lift it out) and ask the child to trace what else goes slack or gets overloaded. The food *chain* from [[Projects/Technology for Young Learners/30 Life & Living Systems/Life & Living Systems - C Grades 3-5]] was a simplification; this is closer to what's actually there — a web where removing one thing ripples outward in ways that aren't always obvious in advance.
 
 ### The Instructions Inside Every Cell
 
-Name it directly: DNA is to a cell what a recipe is to a cake, or a program is to a computer — step-by-step instructions, stored, followed to build and run something. State this as an explicit echo of [[Computing & Logic - D Grades 6-8]]'s own instructions idea: both are a stored sequence of steps that produces a result when followed, just written in a completely different "language." Ask the child: "if DNA has typos sometimes, what do you think that might do to the result?" Those typos are exactly what the word mutation means — a change in the instructions that changes what gets built.
+Name it directly: DNA is to a cell what a recipe is to a cake, or a program is to a computer — step-by-step instructions, stored, followed to build and run something. State this as an explicit echo of [[Projects/Technology for Young Learners/60 Computing & Logic/Computing & Logic - D Grades 6-8]]'s own instructions idea: both are a stored sequence of steps that produces a result when followed, just written in a completely different "language." Ask the child: "if DNA has typos sometimes, what do you think that might do to the result?" Those typos are exactly what the word mutation means — a change in the instructions that changes what gets built.
 

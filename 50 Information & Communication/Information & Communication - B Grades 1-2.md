@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** a message needs a sender and a receiver, and the same word can mean different things depending on the situation (context).
 
-**Spiral note:** builds on [[Information & Communication - A PreK-K]] — turn-taking and signals are familiar; this band names the sender/receiver structure explicitly and introduces context through simple examples.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - A PreK-K]] — turn-taking and signals are familiar; this band names the sender/receiver structure explicitly and introduces context through simple examples.
 
 ## Hands-on activities
 - Play a simple secret-code game (e.g., tap codes, a basic substitution alphabet) — one child sends, another receives and decodes.
@@ -26,7 +25,7 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Code** — an agreed-on system that turns a message into a different form so it can be sent, which only works if both sides know it.
 - **Context** — the surrounding situation that tells you which meaning of a word or signal is the right one.
 
-Held back for later: *context-switching* (the cost of moving attention between two different things) and *markup* (a separate layer of instructions about how to display a message, on top of its words) — both arrive by name in [[Information & Communication - C Grades 3-5]].
+Held back for later: *context-switching* (the cost of moving attention between two different things) and *markup* (a separate layer of instructions about how to display a message, on top of its words) — both arrive by name in [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - C Grades 3-5]].
 
 ## Draft
 
@@ -36,11 +35,11 @@ Before any game, just point at a few everyday moments and name the two roles out
 
 ### Sending a Secret Code
 
-Teach her one simple code — a tap code (one tap per letter's position, or a made-up tap-count for a short set of words), or a basic substitution ("A" means "go," two taps means "stop"). One of you is the sender, the other the receiver: the sender taps the message, the receiver has to decode it without seeing it written down. Swap roles. The lesson is implicit in the mechanics — a message only works if the receiver knows the same code the sender used, which is worth asking about directly: "What would happen if I used my code but you didn't know it?" This is the first hint at a much bigger idea — see [[Information & Communication - D Grades 6-8]] for how computers do the same thing with codes like binary.
+Teach her one simple code — a tap code (one tap per letter's position, or a made-up tap-count for a short set of words), or a basic substitution ("A" means "go," two taps means "stop"). One of you is the sender, the other the receiver: the sender taps the message, the receiver has to decode it without seeing it written down. Swap roles. The lesson is implicit in the mechanics — a message only works if the receiver knows the same code the sender used, which is worth asking about directly: "What would happen if I used my code but you didn't know it?" This is the first hint at a much bigger idea — see [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - D Grades 6-8]] for how computers do the same thing with codes like binary.
 
 ### One Word, Two Meanings
 
-Say the word "bat" and ask her to act out what it means — she'll probably pick one. Then ask if there's another "bat," and act out the other (the animal vs. the baseball bat). Try a few more ("bark," "trunk," "spring") and ask each time: "How do you know which one I mean?" The answer is context — the rest of the sentence, or what's happening around you, tells you which meaning is right even though the word itself didn't change. This is worth revisiting later as something that costs a small moment of mental work to sort out — see [[Information & Communication - C Grades 3-5]].
+Say the word "bat" and ask her to act out what it means — she'll probably pick one. Then ask if there's another "bat," and act out the other (the animal vs. the baseball bat). Try a few more ("bark," "trunk," "spring") and ask each time: "How do you know which one I mean?" The answer is context — the rest of the sentence, or what's happening around you, tells you which meaning is right even though the word itself didn't change. This is worth revisiting later as something that costs a small moment of mental work to sort out — see [[Projects/Technology for Young Learners/50 Information & Communication/Information & Communication - C Grades 3-5]].
 
 ### Telephone
 

@@ -1,6 +1,5 @@
 ---
 status: draft
-kind: technical
 created: "2026-10-22"
 tags: [youth-curriculum]
 ---
@@ -9,7 +8,7 @@ tags: [youth-curriculum]
 
 **Core idea:** Newton's laws explain motion qualitatively, and friction is really energy being converted to heat — energy doesn't disappear, it changes form.
 
-**Spiral note:** builds on [[Forces & Motion - C Grades 3-5]] — now the measured, named effects get a mechanism: force causes acceleration, and "lost" energy to friction is conserved as heat, setting up the energy-conservation idea that [[Matter & Energy - D Grades 6-8]] picks up from the chemistry side.
+**Spiral note:** builds on [[Projects/Technology for Young Learners/10 Forces & Motion/Forces & Motion - C Grades 3-5]] — now the measured, named effects get a mechanism: force causes acceleration, and "lost" energy to friction is conserved as heat, setting up the energy-conservation idea that [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - D Grades 6-8]] picks up from the chemistry side.
 
 ## Hands-on activities
 - Feel a surface get warm after rubbing two objects together fast — that warmth *is* the "lost" kinetic energy.
@@ -28,15 +27,15 @@ Words this band uses, defined the way we'd describe them to someone who'd never 
 - **Radiation pressure** — the original explanation for the radiometer's spin, later disproven: light itself pushing directly on the vanes.
 
 ## Source Clippings
-- [[Crookes radiometer]] — the baseline Wikipedia summary of the device and the accepted thermal-transpiration theory.
-- [[Crookes Radiometer a Surprisingly Persistent Scientific Mystery]] — full history of the competing theories, ending with Liu's transimpact theory.
-- [[Crookes Radiometer Explained. Newest Theory! (4K)]] — same theories, plus hands-on tests with flashlight/laser/UV light/cold/a Wimshurst generator.
+- Crookes radiometer — the baseline Wikipedia summary of the device and the accepted thermal-transpiration theory. (not yet clipped into the vault)
+- Crookes Radiometer a Surprisingly Persistent Scientific Mystery — full history of the competing theories, ending with Liu's transimpact theory. (not yet clipped into the vault)
+- Crookes Radiometer Explained. Newest Theory! (4K) — same theories, plus hands-on tests with flashlight/laser/UV light/cold/a Wimshurst generator. (not yet clipped into the vault)
 
 ## Draft
 
 ### Where Did the Energy Go?
 
-Have the child rub their hands together fast for ten seconds and notice the warmth, then ask directly: "That ball you dropped back in Band C eventually stopped bouncing. Where did its energy go?" Most kids will shrug or guess it disappeared. Point back at their own warm hands: the energy didn't disappear, it turned into heat — the same way the sliding, rubbing surfaces in the friction-ranking activity were quietly heating up the whole time, just too little to feel by hand. This is energy conservation stated the way a middle-schooler can actually use it: energy changes form, it doesn't vanish — a principle [[Matter & Energy - D Grades 6-8]] picks up again from the chemistry side.
+Have the child rub their hands together fast for ten seconds and notice the warmth, then ask directly: "That ball you dropped back in Band C eventually stopped bouncing. Where did its energy go?" Most kids will shrug or guess it disappeared. Point back at their own warm hands: the energy didn't disappear, it turned into heat — the same way the sliding, rubbing surfaces in the friction-ranking activity were quietly heating up the whole time, just too little to feel by hand. This is energy conservation stated the way a middle-schooler can actually use it: energy changes form, it doesn't vanish — a principle [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - D Grades 6-8]] picks up again from the chemistry side.
 
 ### Same Push, Different Track
 
@@ -48,5 +47,5 @@ Roll one cart into a second, identical cart sitting still, ideally with carts th
 
 ### The Radiometer, Revisited for Real
 
-Pull the Band B radiometer back out and run it again — light, color filters, cupped hands, the freezer — but this time go through the actual history of the explanation. Crookes himself, in 1873, thought light was literally pushing the vanes (radiation pressure); tell the child this was a real scientist's real published theory, and that it was wrong, disproven a few years later by Schuster and Lebedev. The explanation accepted since 1879 (Reynolds' thermal transpiration) is about gas molecules behaving differently at the warm black edge than the cool white edge — the black side heating up faster, as [[Matter & Energy - D Grades 6-8]] traces, is what starts the whole chain. Then tell them a newer theory (Liu, at Stanford) argues thermal transpiration alone doesn't explain everything observed, and proposes an electrostatic effect instead — meaning this "settled" 1870s toy might still not be fully explained, a century and a half later. Close by asking: "Does it bother you that scientists still argue about something this simple-looking, or is that kind of exciting?" Either answer is the right one.
+Pull the Band B radiometer back out and run it again — light, color filters, cupped hands, the freezer — but this time go through the actual history of the explanation. Crookes himself, in 1873, thought light was literally pushing the vanes (radiation pressure); tell the child this was a real scientist's real published theory, and that it was wrong, disproven a few years later by Schuster and Lebedev. The explanation accepted since 1879 (Reynolds' thermal transpiration) is about gas molecules behaving differently at the warm black edge than the cool white edge — the black side heating up faster, as [[Projects/Technology for Young Learners/20 Matter & Energy/Matter & Energy - D Grades 6-8]] traces, is what starts the whole chain. Then tell them a newer theory (Liu, at Stanford) argues thermal transpiration alone doesn't explain everything observed, and proposes an electrostatic effect instead — meaning this "settled" 1870s toy might still not be fully explained, a century and a half later. Close by asking: "Does it bother you that scientists still argue about something this simple-looking, or is that kind of exciting?" Either answer is the right one.
 
